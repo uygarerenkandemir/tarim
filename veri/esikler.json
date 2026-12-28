@@ -785,6 +785,70 @@
    "kaynak": "docs/yontem.md 11.1. Azında en düşük %2 yirmi hücrenin altına iner",
    "yontem_bolumu": "11.1",
    "gercek_veride_olculecek": true
+  },
+  "canli_gecmis_yil": {
+   "deger": 8,
+   "birim": "sezon",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md 11.6",
+   "yontem_bolumu": "11.6",
+   "gercek_veride_olculecek": true
+  },
+  "canli_gecmis_sahne": {
+   "deger": 6,
+   "birim": "sahne",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md 11.6",
+   "yontem_bolumu": "11.6",
+   "gercek_veride_olculecek": true
+  },
+  "canli_gecmis_kayit_bulut": {
+   "deger": 80,
+   "birim": "%",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md 11.6",
+   "yontem_bolumu": "11.6",
+   "gercek_veride_olculecek": true
+  },
+  "canli_gecmis_en_az_acik": {
+   "deger": 5,
+   "birim": "%",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md 11.6",
+   "yontem_bolumu": "11.6",
+   "gercek_veride_olculecek": true
+  },
+  "canli_gecmis_tur_payi": {
+   "deger": 70,
+   "birim": "%",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md 11.6",
+   "yontem_bolumu": "11.6",
+   "gercek_veride_olculecek": true
+  },
+  "canli_gecmis_seyrek": {
+   "deger": 40,
+   "birim": "sıra",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md 11.6",
+   "yontem_bolumu": "11.6",
+   "gercek_veride_olculecek": true
+  },
+  "canli_gecmis_en_az_yil": {
+   "deger": 6,
+   "birim": "yıl",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md 11.6",
+   "yontem_bolumu": "11.6",
+   "gercek_veride_olculecek": true
+  },
+  "canli_gecmis_gerek": {
+   "deger": 75,
+   "birim": "%",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md 11.6",
+   "yontem_bolumu": "11.6",
+   "gercek_veride_olculecek": true
   }
  },
  "kayitlar": [
